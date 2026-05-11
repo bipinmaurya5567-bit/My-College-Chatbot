@@ -1,0 +1,41 @@
+College: St. John College of Engineering & Management
+Location: Palghar, Maharashtra
+Courses: B.Tech (AI&ML, CS, Mechanical, Civil)
+
+=== FEES STRUCTURE ===
+- B.Tech AI&ML: Rs. 1,20,000 per year
+- B.Tech CS: Rs. 1,10,000 per year
+- B.Tech Mechanical: Rs. 95,000 per year
+- Hostel: Rs. 60,000 per year
+- Library: Rs. 2,000 per year
+
+=== EXAM SCHEDULE ===
+- Mid Sem Exams: October 15-22
+- End Sem Exams: November 25 - December 5
+- Result Date: January 10
+- Backlog Exams: February 1-10
+
+=== ADMISSION PROCESS ===
+- Entrance: MHT-CET / JEE Mains
+- Forms Available: June every year
+- Merit List: July
+- Admission Deadline: August 31
+- Contact: admission@sjcem.edu.in
+
+=== COLLEGE TIMINGS ===
+- College Hours: 9:00 AM to 5:00 PM
+- Library: 8:00 AM to 8:00 PM
+- Office: 10:00 AM to 4:00 PM
+- Canteen: 8:30 AM to 6:00 PM
+
+=== HOSTEL INFO ===
+- Boys Hostel: Available
+- Girls Hostel: Available
+- Fees: Rs. 60,000 per year
+- Includes: Food, WiFi, Laundry
+- Contact: hostel@sjcem.edu.in
+
+=== IMPORTANT CONTACTS ===
+- Principal: principal@sjcem.edu.in
+- Admission Office: 02525-123456
+- Helpdesk: help@sjcem.edu.in
